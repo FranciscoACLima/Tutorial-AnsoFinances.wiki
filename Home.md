@@ -25,7 +25,9 @@ A configuração do botão para o método delete() também foi retirado da docum
 
 O comando para adicionar o plugin do SQlite foi: ionic plugin add cordova-sqlite-storage
 
-Para usar o plugin SQlite, segui as instruções do site: https://www.thepolyglotdeveloper.com/2015/12/use-sqlite-in-ionic-2-instead-of-local-storage/
+Para usar o plugin SQlite, segui as instruções do site abaixo, juntando com as informações da aula.
+
+https://www.thepolyglotdeveloper.com/2015/12/use-sqlite-in-ionic-2-instead-of-local-storage/
 
 
 	 
