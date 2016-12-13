@@ -1,7 +1,10 @@
 # Acompanhamento do Tutorial
 
 ## Aula 01:
-A diferença principal é que o Ionic 2 RC3 segue a de pastas do Angular 2, versão final, que usa TypeScript como padrão (arquivos .ts) e torna a estrutura de módulos obrigatória. Desta forma, cada um dos componentes desenvolvidos durante o curso deverão ser registrados no arquivo app.module.ts.
+
+A diferença principal é que o Ionic 2 RC3 segue a estrutura de pastas do Angular 2, versão final, que usa TypeScript como padrão (arquivos .ts) e torna a organização por módulos obrigatória.
+
+Desta forma, cada um dos componentes desenvolvidos durante o curso deverão ser registrados no arquivo app.module.ts.
 
 ## Aula 02:
 
