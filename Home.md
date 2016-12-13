@@ -11,11 +11,11 @@ Desta forma, cada um dos componentes desenvolvidos durante o curso deverão ser 
 Não há diferenças importantes.
 
 ## Aula 03:
-O botão fab não funciona como foi demonstrado, peguei a estrutura diretamente da documentação do Ionic 2.
+O botão fab não funciona como foi demonstrado, peguei o modelo diretamente da documentação do Ionic 2.
 
 O componente ModalContasPage teve que ser registrado no AppModuele para funcionar.
 
-O import Modal foi trocado por ModalController. O ModalController tem seu próprio método present() não precisando usar NavController.
+O import Modal foi trocado por ModalController. ModalController tem seu próprio método present() não precisando usar NavController.
 
 A captura do fechamento do Modal é onDidDismiss() e não onDismiss() como na aula.
 
