@@ -20,6 +20,12 @@ O import Modal foi trocado por ModalController. ModalController tem seu próprio
 A captura do fechamento do Modal é onDidDismiss() e não onDismiss() como na aula.
 
 A configuração do botão para o método delete() também foi retirado da documentação do Ionic 2.
+
+## Aula 04
+
+O comando para adicionar o plugin do sqlite foi: ionic plugin add cordova-sqlite-storage
+
+
 	 
 	
 
