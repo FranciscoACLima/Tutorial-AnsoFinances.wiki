@@ -29,6 +29,12 @@ Para usar o plugin SQlite, segui as instruções do site abaixo, juntando com as
 
 https://www.thepolyglotdeveloper.com/2015/12/use-sqlite-in-ionic-2-instead-of-local-storage/
 
+## Aula 05
+
+Comando para instalar o toast: ionic plugin add cordova-plugin-x-toast
+
+O método usado para o NavController disparar o botão de confirmação foi push() e não present() como está na aula.
+
 
 	 
 	
