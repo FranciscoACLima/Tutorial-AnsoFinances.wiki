@@ -1,14 +1,22 @@
 # Acompanhamento do Tutorial
+
 ## Aula 01:
-	A diferença principal é que o Ionic 2 RC3 segue a de pastas do Angular 2, versão final, que usa TypeScript como padrão (arquivos .ts) e torna a estrutura de módulos obrigatória. Desta forma, cada um dos componentes desenvolvidos durante o curso deverão ser registrados no arquivo app.module.ts.
+A diferença principal é que o Ionic 2 RC3 segue a de pastas do Angular 2, versão final, que usa TypeScript como padrão (arquivos .ts) e torna a estrutura de módulos obrigatória. Desta forma, cada um dos componentes desenvolvidos durante o curso deverão ser registrados no arquivo app.module.ts.
+
 ## Aula 02:
-	Não há diferenças importantes.
+
+Não há diferenças importantes.
+
 ## Aula 03:
-	O botão fab não funciona como foi demonstrado, peguei a estrutura diretamente da documentação do Ionic 2.
-	O componente ModalContasPage teve que ser registrado no AppModuele para funcionar.
-	O import Modal foi trocado por ModalController. O ModalController tem seu próprio método present() não precisando usar NavController.
-	A captura do fechamento do Modal é onDidDismiss() e não onDismiss() como na aula.
-	A configuração do botão para o método delete() também foi retirado da documentação do Ionic 2.
+O botão fab não funciona como foi demonstrado, peguei a estrutura diretamente da documentação do Ionic 2.
+
+O componente ModalContasPage teve que ser registrado no AppModuele para funcionar.
+
+O import Modal foi trocado por ModalController. O ModalController tem seu próprio método present() não precisando usar NavController.
+
+A captura do fechamento do Modal é onDidDismiss() e não onDismiss() como na aula.
+
+A configuração do botão para o método delete() também foi retirado da documentação do Ionic 2.
 	 
 	
 
