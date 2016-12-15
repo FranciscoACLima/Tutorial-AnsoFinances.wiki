@@ -35,6 +35,9 @@ Comando para instalar o toast: ionic plugin add cordova-plugin-x-toast
 
 O método usado para o NavController disparar o botão de confirmação foi push() e não present() como está na aula.
 
+## Aula 06
+Basicamente foram as mesmas alterações que foram feitas nas aulas 03 e 04. Até a inserção do lançamento e a lista está funcionando. O único ponto que não entendi é que na abertura da tela, o getList() de lançamentos não está funcionando. Só funciona quando vamos para contas e voltamos ou quando inserimos um novo lançamento.
+
 
 	 
 	
