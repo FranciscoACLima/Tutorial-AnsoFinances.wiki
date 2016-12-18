@@ -54,6 +54,11 @@ Os métodos para edição e exclusão dos lançamentos seguiram a mesma estrutur
 Optei por, neste momento, não fazer a transformação de data para número inteiro. Vou ver se isto vai me atrapalhar nas outras aulas. Se atrapalhar, utilizo o sistema que o Anderson mostrou nesta aula.
 
 O último ponto é que a alteração do css não precisa ser declarada em nenhum arquivo.
+
+## Aula 08
+
+O component data-filter foi criado com o comando: ionic g component data-filter. Para usá-lo foi necessário apenas fazer sua declaração no app.module
+
 	 
 	
 
