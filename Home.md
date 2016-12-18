@@ -52,7 +52,8 @@ este fim. O comando para criar o pipe foi: ionic g pipe status-pgto
 Os métodos para edição e exclusão dos lançamentos seguiram a mesma estrutura que usei nas contas. Ainda estou com problemas no carregamento da primeira página. Sempre que o aplicativo é aberto há um erro no SQLlite, ele só está funcionando quando navego entre as páginas indo para conta e voltando para home.
 
 Optei por, neste momento, não fazer a transformação de data para número inteiro. Vou ver se isto vai me atrapalhar nas outras aulas. Se atrapalhar, utilizo o sistema que o Anderson mostrou nesta aula.
- 
+
+O último ponto é que a alteração do css não precisa ser declarada em nenhum arquivo.
 	 
 	
 
