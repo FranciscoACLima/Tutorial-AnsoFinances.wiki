@@ -38,7 +38,21 @@ O método usado para o NavController disparar o botão de confirmação foi push
 ## Aula 06
 Basicamente foram as mesmas alterações que foram feitas nas aulas 03 e 04. Até a inserção do lançamento e a lista está funcionando. O único ponto que não entendi é que na abertura da tela, o getList() de lançamentos não está funcionando. Só funciona quando vamos para contas e voltamos ou quando inserimos um novo lançamento.
 
+## Aula 07
+Nesta aula, fiz a atualização do Ionic 2 para a versão RC4, desta forma pude utilizar o pipe date para formatar a data do lançamento, na versão RC3 o pipe retornava a data sempre com um dia de diferença.
+Para atualizar o projeto, depois da alteração no arquivo package.json, usei o comando: npm install
 
+Para formatação dos valores utilizei o LOCAL_ID. A configuração foi feita no app.module.
+
+Observem que a declaração do Pipe currency agora só aceita a moeda e true/false para identificar o símbolo dela.
+
+Para aprender sobre uso de pipes, fiz a formatação do item.pago através do pipe "statusPgto" que criei para
+este fim. O comando para criar o pipe foi: ionic g pipe status-pgto
+
+Os métodos para edição e exclusão dos lançamentos seguiram a mesma estrutura que usei nas contas. Ainda estou com problemas no carregamento da primeira página. Sempre que o aplicativo é aberto há um erro no SQLlite, ele só está funcionando quando navego entre as páginas indo para conta e voltando para home.
+
+Optei por, neste momento, não fazer a transformação de data para número inteiro. Vou ver se isto vai me atrapalhar nas outras aulas. Se atrapalhar, utilizo o sistema que o Anderson mostrou nesta aula.
+ 
 	 
 	
 
