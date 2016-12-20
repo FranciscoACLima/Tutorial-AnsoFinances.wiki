@@ -59,7 +59,7 @@ O último ponto é que a alteração do css não precisa ser declarada em nenhum
 
 O component data-filter foi criado com o comando: ionic g component data-filter. Para usá-lo foi necessário apenas fazer sua declaração no app.module.
 
-Antes de continuar a aula, fiz algumas alterações para eliminar o erro do SQLite na abertura da aplicação (http://stackoverflow.com/questions/39547639/ionic-2-error-referenceerror-sqliteplugin-is-not-defined).
+Antes de continuar a aula, fiz algumas alterações para eliminar o erro do SQLite na abertura da aplicação (http://stackoverflow.com/questions/39547639/ionic-2-error-referenceerror-sqliteplugin-is-not-defined). O plugin do SQLite que está sendo usado não funciona no modo serve do Ionic. Desde o momento em que o instalei, estou testando usando apenas o modo run android.
 
 
 	 
