@@ -61,6 +61,8 @@ O component data-filter foi criado com o comando: ionic g component data-filter.
 
 Antes de continuar a aula, fiz algumas alterações para eliminar o erro do SQLite na abertura da aplicação (http://stackoverflow.com/questions/39547639/ionic-2-error-referenceerror-sqliteplugin-is-not-defined). O plugin do SQLite que está sendo usado não funciona no modo serve do Ionic. Desde o momento em que o instalei, estou testando usando apenas o modo run android.
 
+Nesta aula não houve muitas alterações em relação ao que foi passado no vídeo. A principal diferença ficou por conta da minha escolha em usar pipe para formatar a data e não passá-la como um inteiro no BD, por isso na hora de fazer a consulta no SQLite não precisei usar os métodos do data-util.
+
 
 	 
 	
