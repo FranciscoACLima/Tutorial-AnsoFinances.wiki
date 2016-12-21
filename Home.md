@@ -63,6 +63,9 @@ Antes de continuar a aula, fiz algumas alterações para eliminar o erro do SQLi
 
 Nesta aula não houve muitas alterações em relação ao que foi passado no vídeo. A principal diferença ficou por conta da minha escolha em usar pipe para formatar a data e não passá-la como um inteiro no BD, por isso na hora de fazer a consulta no SQLite não precisei usar os métodos do data-util.
 
+## Aula 09
+
+Nesta aula, foram poucas as alterações. Tive apenas que adaptar um pouco o SQL.
 
 	 
 	
