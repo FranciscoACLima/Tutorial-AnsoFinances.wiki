@@ -65,7 +65,7 @@ Nesta aula não houve muitas alterações em relação ao que foi passado no ví
 
 ## Aula 09
 
-Nesta aula, foram poucas as alterações. Tive apenas que adaptar um pouco o SQL.
+Nesta aula, foram poucas as alterações. Tive apenas que adaptar um pouco o SQL para funcionar com os valores true e false que estão sendo gravados no BD.
 
 	 
 	
