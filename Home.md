@@ -71,7 +71,7 @@ Nesta aula, foram poucas as alterações. Tive apenas que adaptar um pouco o SQL
 
 Finalizando o curso do AnsoDev (http://ansodev.com/) a última etapa ficou pronta. Dá para perceber alguns comportamentos diferentes, entre o aplicativo original e este adaptado. Mas os pontos principais estão presentes. Acredito que o código possa auxiliar quem está seguindo as aulas do curso.
 
-## Complementos - Indo além do final do Curso
+## Complementos - indo além do final do Curso
 
 ### 01 - Melhorias no acesso ao SQLite
 
