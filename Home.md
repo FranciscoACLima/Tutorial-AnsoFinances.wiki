@@ -67,6 +67,12 @@ Nesta aula não houve muitas alterações em relação ao que foi passado no ví
 
 Nesta aula, foram poucas as alterações. Tive apenas que adaptar um pouco o SQL para funcionar com os valores true e false que estão sendo gravados no BD.
 
+## Aula 10
+
+Finalizando o curso do AnsoDev (http://ansodev.com/) a última etapa ficou pronta. Dá para perceber alguns comportamentos diferentes, entre o aplicativo original e este adaptado. Mas os pontos principais estão presentes. Acredito que o código possa auxiliar quem está seguindo as aulas do curso.
+
+
+
 	 
 	
 
