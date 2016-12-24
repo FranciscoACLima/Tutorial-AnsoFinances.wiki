@@ -71,7 +71,11 @@ Nesta aula, foram poucas as alterações. Tive apenas que adaptar um pouco o SQL
 
 Finalizando o curso do AnsoDev (http://ansodev.com/) a última etapa ficou pronta. Dá para perceber alguns comportamentos diferentes, entre o aplicativo original e este adaptado. Mas os pontos principais estão presentes. Acredito que o código possa auxiliar quem está seguindo as aulas do curso.
 
+## Complementos - Indo além do final do Curso
 
+### 01 - Melhorias no acesso ao SQLite
+
+Com a forma como o sistema ficou finalizado, o banco de dados SQLite era aberto várias vezes, não estava muito bom. Neste complemento ao curso, modifiquei as classes dao-lancamentos e dao-contas e providers que são carregados no app.module, de forma que haja uma única instância de cada tabela sendo executada. Os métodos ficaram mais simples e o acesso bem mais rápido.
 
 	 
 	
